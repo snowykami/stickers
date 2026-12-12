@@ -1,10 +1,8 @@
 # SnowyKami OC 表情包合集 (Stickers)
 
-面向开发者日常沟通、云原生可观测运维与 AI 时代打工人的 Q 版 OC 表情包合集。全部贴纸均为 **512×512 透明底 PNG**（外轮廓圆润白描边 / 场景图圆角白底标题卡片），可直接打包上传 Telegram 贴纸包，也适用于微信、QQ、飞书与 Discord。
+## 表情包分类一览
 
-## 表情包分类一览（共 22 张）
-
-### 1. 日常情绪 & 互动（8 张）
+### 1. 日常情绪 & 互动
 
 | OK 手势 | 死鱼眼无语 | 咖啡续命 | 暴怒冒青筋 |
 | :---: | :---: | :---: | :---: |
@@ -16,7 +14,7 @@
 | <img src="./img/push_glasses.png" width="160" alt="推眼镜思考" /> | <img src="./img/shocked.png" width="160" alt="震惊" /> | <img src="./img/confused.png" width="160" alt="疑惑问号" /> | <img src="./img/tietie_luna.png" width="160" alt="贴贴~" /> |
 | `img/push_glasses.png` | `img/shocked.png` | `img/confused.png` | `img/tietie_luna.png` |
 
-### 2. 开发 & 云原生可观测（9 张）
+### 2. 开发 & 云原生可观测
 
 | 在我这里是好的 | 在忙，晚点回 | 服务器炸了（× Luna） | 集群炸了（K8s × Docker） |
 | :---: | :---: | :---: | :---: |
@@ -33,17 +31,17 @@
 | <img src="./img/project_launch.png" width="160" alt="项目上线，冲鸭！" /> | | | |
 | `img/project_launch.png` | | | |
 
-### 3. AI 时代打工人（5 张）
+### 3. AI 打工人
 
 | Token 不足 | 周额度又爆了 (7d) | 模型幻觉 | 上下文过长 |
 | :---: | :---: | :---: | :---: |
 | <img src="./img/token_low.png" width="160" alt="Token 不足" /> | <img src="./img/weekly_quota.png" width="160" alt="周额度又爆了" /> | <img src="./img/hallucination.png" width="160" alt="模型幻觉" /> | <img src="./img/context_overflow.png" width="160" alt="上下文过长" /> |
 | `img/token_low.png` | `img/weekly_quota.png` | `img/hallucination.png` | `img/context_overflow.png` |
 
-| 已深度思考10秒 | | | |
+| 已深度思考10秒 | 去吧，SubAgent！ | | |
 | :---: | :---: | :---: | :---: |
-| <img src="./img/deep_thinking.png" width="160" alt="已深度思考10秒" /> | | | |
-| `img/deep_thinking.png` | | | |
+| <img src="./img/deep_thinking.png" width="160" alt="已深度思考10秒" /> | <img src="./img/subagent_go.png" width="160" alt="去吧，SubAgent！" /> | | |
+| `img/deep_thinking.png` | `img/subagent_go.png` | | |
 
 ---
 
