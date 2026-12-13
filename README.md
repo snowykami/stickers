@@ -26,10 +26,10 @@
 | <img src="./stickers/devops/p0_alert.png" width="160" alt="P0告警！救火！" /> | <img src="./stickers/devops/moyu.png" width="160" alt="今日宜摸鱼" /> | <img src="./stickers/devops/goodnight.png" width="160" alt="晚安，明天继续" /> | <img src="./stickers/devops/leave_on_time.png" width="160" alt="准点下班！" /> |
 | `stickers/devops/p0_alert.png` | `stickers/devops/moyu.png` | `stickers/devops/goodnight.png` | `stickers/devops/leave_on_time.png` |
 
-| 项目上线，冲鸭！ | | | |
+| 项目上线，冲鸭！ | git push --force（× Luna） | git merge（× Luna） | |
 | :---: | :---: | :---: | :---: |
-| <img src="./stickers/devops/project_launch.png" width="160" alt="项目上线，冲鸭！" /> | | | |
-| `stickers/devops/project_launch.png` | | | |
+| <img src="./stickers/devops/project_launch.png" width="160" alt="项目上线，冲鸭！" /> | <img src="./stickers/devops/git_force_push.png" width="160" alt="git push --force" /> | <img src="./stickers/devops/git_merge.png" width="160" alt="git merge" /> | |
+| `stickers/devops/project_launch.png` | `stickers/devops/git_force_push.png` | `stickers/devops/git_merge.png` | |
 
 ### 3. AI 打工人 (`stickers/ai/`)
 
@@ -55,25 +55,30 @@
 | <img src="./stickers/http/400.png" width="160" alt="400 Bad Request" /> | <img src="./stickers/http/401.png" width="160" alt="401 Unauthorized" /> | <img src="./stickers/http/402.png" width="160" alt="402 Payment Required" /> | <img src="./stickers/http/403.png" width="160" alt="403 Forbidden" /> |
 | `stickers/http/400.png` | `stickers/http/401.png` | `stickers/http/402.png` | `stickers/http/403.png` |
 
-| 404 Not Found | 405 Method Not Allowed | 413 Payload Too Large | 418 I'm a teapot |
+| 404 Not Found | 405 Method Not Allowed | 409 Conflict（× Luna） | 413 Payload Too Large |
 | :---: | :---: | :---: | :---: |
-| <img src="./stickers/http/404.png" width="160" alt="404 Not Found" /> | <img src="./stickers/http/405.png" width="160" alt="405 Method Not Allowed" /> | <img src="./stickers/http/413.png" width="160" alt="413 Payload Too Large" /> | <img src="./stickers/http/418.png" width="160" alt="418 I'm a teapot" /> |
-| `stickers/http/404.png` | `stickers/http/405.png` | `stickers/http/413.png` | `stickers/http/418.png` |
+| <img src="./stickers/http/404.png" width="160" alt="404 Not Found" /> | <img src="./stickers/http/405.png" width="160" alt="405 Method Not Allowed" /> | <img src="./stickers/http/409.png" width="160" alt="409 Conflict" /> | <img src="./stickers/http/413.png" width="160" alt="413 Payload Too Large" /> |
+| `stickers/http/404.png` | `stickers/http/405.png` | `stickers/http/409.png` | `stickers/http/413.png` |
 
-| 429 Too Many Requests | 451 Unavailable For Legal Reasons | 500 Internal Server Error | 502 Bad Gateway |
+| 418 I'm a teapot | 429 Too Many Requests | 450 Parental Controls（× Luna） | 451 Unavailable For Legal Reasons |
 | :---: | :---: | :---: | :---: |
-| <img src="./stickers/http/429.png" width="160" alt="429 Too Many Requests" /> | <img src="./stickers/http/451.png" width="160" alt="451 Unavailable For Legal Reasons" /> | <img src="./stickers/http/500.png" width="160" alt="500 Internal Server Error" /> | <img src="./stickers/http/502.png" width="160" alt="502 Bad Gateway" /> |
-| `stickers/http/429.png` | `stickers/http/451.png` | `stickers/http/500.png` | `stickers/http/502.png` |
+| <img src="./stickers/http/418.png" width="160" alt="418 I'm a teapot" /> | <img src="./stickers/http/429.png" width="160" alt="429 Too Many Requests" /> | <img src="./stickers/http/450.png" width="160" alt="450 Blocked by Windows Parental Controls" /> | <img src="./stickers/http/451.png" width="160" alt="451 Unavailable For Legal Reasons" /> |
+| `stickers/http/418.png` | `stickers/http/429.png` | `stickers/http/450.png` | `stickers/http/451.png` |
 
-| 503 Service Unavailable | 504 Gateway Timeout | 520 I Love You（彩蛋） | 521 Web Server Is Down (CF) |
+| 500 Internal Server Error | 502 Bad Gateway | 503 Service Unavailable | 504 Gateway Timeout |
 | :---: | :---: | :---: | :---: |
-| <img src="./stickers/http/503.png" width="160" alt="503 Service Unavailable" /> | <img src="./stickers/http/504.png" width="160" alt="504 Gateway Timeout" /> | <img src="./stickers/http/520.png" width="160" alt="520 I Love You" /> | <img src="./stickers/http/521.png" width="160" alt="521 Web Server Is Down" /> |
-| `stickers/http/503.png` | `stickers/http/504.png` | `stickers/http/520.png` | `stickers/http/521.png` |
+| <img src="./stickers/http/500.png" width="160" alt="500 Internal Server Error" /> | <img src="./stickers/http/502.png" width="160" alt="502 Bad Gateway" /> | <img src="./stickers/http/503.png" width="160" alt="503 Service Unavailable" /> | <img src="./stickers/http/504.png" width="160" alt="504 Gateway Timeout" /> |
+| `stickers/http/500.png` | `stickers/http/502.png` | `stickers/http/503.png` | `stickers/http/504.png` |
 
-| 522 Connection Timed Out (CF) | 523 Origin Is Unreachable (CF) | 530 Origin DNS Error (CF) | |
+| 520 I Love You（彩蛋） | 521 Web Server Is Down (CF) | 522 Connection Timed Out (CF) | 523 Origin Is Unreachable（× Luna） |
 | :---: | :---: | :---: | :---: |
-| <img src="./stickers/http/522.png" width="160" alt="522 Connection Timed Out" /> | <img src="./stickers/http/523.png" width="160" alt="523 Origin Is Unreachable" /> | <img src="./stickers/http/530.png" width="160" alt="530 Origin DNS Error" /> | |
-| `stickers/http/522.png` | `stickers/http/523.png` | `stickers/http/530.png` | |
+| <img src="./stickers/http/520.png" width="160" alt="520 I Love You" /> | <img src="./stickers/http/521.png" width="160" alt="521 Web Server Is Down" /> | <img src="./stickers/http/522.png" width="160" alt="522 Connection Timed Out" /> | <img src="./stickers/http/523.png" width="160" alt="523 Origin Is Unreachable" /> |
+| `stickers/http/520.png` | `stickers/http/521.png` | `stickers/http/522.png` | `stickers/http/523.png` |
+
+| 530 Origin DNS Error (CF) | | | |
+| :---: | :---: | :---: | :---: |
+| <img src="./stickers/http/530.png" width="160" alt="530 Origin DNS Error" /> | | | |
+| `stickers/http/530.png` | | | |
 
 ---
 
