@@ -14,6 +14,11 @@
 | <img src="./stickers/daily/push_glasses.png" width="160" alt="推眼镜思考" /> | <img src="./stickers/daily/shocked.png" width="160" alt="震惊" /> | <img src="./stickers/daily/confused.png" width="160" alt="疑惑问号" /> | <img src="./stickers/daily/tietie_luna.png" width="160" alt="贴贴~" /> |
 | `stickers/daily/push_glasses.png` | `stickers/daily/shocked.png` | `stickers/daily/confused.png` | `stickers/daily/tietie_luna.png` |
 
+| 猫死掉！（猫耳） | 摸摸~（猫耳） | 男的敢靠近一棒子打死（猫耳） | |
+| :---: | :---: | :---: | :---: |
+| <img src="./stickers/daily/neko_dead.png" width="160" alt="猫死掉！" /> | <img src="./stickers/daily/neko_pat.png" width="160" alt="摸摸~" /> | <img src="./stickers/daily/stay_away_bonk.png" width="160" alt="男的敢靠近一棒子打死" /> | |
+| `stickers/daily/neko_dead.png` | `stickers/daily/neko_pat.png` | `stickers/daily/stay_away_bonk.png` | |
+
 ### 2. 开发 & 云原生可观测 (`stickers/devops/`)
 
 | 在我这里是好的 | 在忙，晚点回 | 服务器炸了（× Luna） | 集群炸了（K8s × Docker） |
@@ -26,10 +31,10 @@
 | <img src="./stickers/devops/p0_alert.png" width="160" alt="P0告警！救火！" /> | <img src="./stickers/devops/moyu.png" width="160" alt="今日宜摸鱼" /> | <img src="./stickers/devops/goodnight.png" width="160" alt="晚安，明天继续" /> | <img src="./stickers/devops/leave_on_time.png" width="160" alt="准点下班！" /> |
 | `stickers/devops/p0_alert.png` | `stickers/devops/moyu.png` | `stickers/devops/goodnight.png` | `stickers/devops/leave_on_time.png` |
 
-| 项目上线，冲鸭！ | git push --force（× Luna） | git merge（× Luna） | |
+| 项目上线，冲鸭！ | git push --force（× Luna） | git merge（× Luna） | 我实习生 别问我（猫耳） |
 | :---: | :---: | :---: | :---: |
-| <img src="./stickers/devops/project_launch.png" width="160" alt="项目上线，冲鸭！" /> | <img src="./stickers/devops/git_force_push.png" width="160" alt="git push --force" /> | <img src="./stickers/devops/git_merge.png" width="160" alt="git merge" /> | |
-| `stickers/devops/project_launch.png` | `stickers/devops/git_force_push.png` | `stickers/devops/git_merge.png` | |
+| <img src="./stickers/devops/project_launch.png" width="160" alt="项目上线，冲鸭！" /> | <img src="./stickers/devops/git_force_push.png" width="160" alt="git push --force" /> | <img src="./stickers/devops/git_merge.png" width="160" alt="git merge" /> | <img src="./stickers/devops/intern_dont_ask.png" width="160" alt="我实习生 别问我" /> |
+| `stickers/devops/project_launch.png` | `stickers/devops/git_force_push.png` | `stickers/devops/git_merge.png` | `stickers/devops/intern_dont_ask.png` |
 
 ### 3. AI 打工人 (`stickers/ai/`)
 
@@ -38,10 +43,10 @@
 | <img src="./stickers/ai/token_low.png" width="160" alt="Token 不足" /> | <img src="./stickers/ai/weekly_quota.png" width="160" alt="周额度又爆了" /> | <img src="./stickers/ai/hallucination.png" width="160" alt="模型幻觉" /> | <img src="./stickers/ai/context_overflow.png" width="160" alt="上下文过长" /> |
 | `stickers/ai/token_low.png` | `stickers/ai/weekly_quota.png` | `stickers/ai/hallucination.png` | `stickers/ai/context_overflow.png` |
 
-| 已深度思考10秒 | 去吧，SubAgent！ | | |
+| 已深度思考10秒 | 去吧，SubAgent！ | 仰望海军（× Luna） | |
 | :---: | :---: | :---: | :---: |
-| <img src="./stickers/ai/deep_thinking.png" width="160" alt="已深度思考10秒" /> | <img src="./stickers/ai/subagent_go.png" width="160" alt="去吧，SubAgent！" /> | | |
-| `stickers/ai/deep_thinking.png` | `stickers/ai/subagent_go.png` | | |
+| <img src="./stickers/ai/deep_thinking.png" width="160" alt="已深度思考10秒" /> | <img src="./stickers/ai/subagent_go.png" width="160" alt="去吧，SubAgent！" /> | <img src="./stickers/ai/admire_navy.png" width="160" alt="仰望海军" /> | |
+| `stickers/ai/deep_thinking.png` | `stickers/ai/subagent_go.png` | `stickers/ai/admire_navy.png` | |
 
 ### 4. HTTP 状态码 (`stickers/http/`)
 
@@ -86,10 +91,15 @@
 
 用于后续继续扩展表情包时保持角色画风、发饰、服装与头身比高度一致：
 
-| 主 OC（方案 A · 无眼镜） | 主 OC（方案 A · 细银框眼镜） | Luna DevOps 娘（联动） | 粉色版本 OC |
+| 主 OC（方案 A · 无眼镜） | 主 OC（方案 A · 细银框眼镜） | 主 OC（猫耳版） | Luna DevOps 娘（联动） |
 | :---: | :---: | :---: | :---: |
-| <img src="./ref/oc_master_ref.png" width="160" alt="主 OC 基准图" /> | <img src="./ref/oc_master_ref_glasses.png" width="160" alt="主 OC 眼镜版基准图" /> | <img src="./ref/luna_master_ref.png" width="160" alt="Luna DevOps 娘基准图" /> | <img src="./ref/pink_oc_master_ref.png" width="160" alt="粉色版本 OC 基准图" /> |
-| `ref/oc_master_ref.png` | `ref/oc_master_ref_glasses.png` | `ref/luna_master_ref.png` | `ref/pink_oc_master_ref.png` |
+| <img src="./ref/oc_master_ref.png" width="160" alt="主 OC 基准图" /> | <img src="./ref/oc_master_ref_glasses.png" width="160" alt="主 OC 眼镜版基准图" /> | <img src="./ref/oc_master_ref_neko.png" width="160" alt="主 OC 猫耳版基准图" /> | <img src="./ref/luna_master_ref.png" width="160" alt="Luna DevOps 娘基准图" /> |
+| `ref/oc_master_ref.png` | `ref/oc_master_ref_glasses.png` | `ref/oc_master_ref_neko.png` | `ref/luna_master_ref.png` |
+
+| 粉色版本 OC | | | |
+| :---: | :---: | :---: | :---: |
+| <img src="./ref/pink_oc_master_ref.png" width="160" alt="粉色版本 OC 基准图" /> | | | |
+| `ref/pink_oc_master_ref.png` | | | |
 
 ## 规格说明
 
