@@ -2,46 +2,78 @@
 
 ## 表情包分类一览
 
-### 1. 日常情绪 & 互动
+### 1. 日常情绪 & 互动 (`stickers/daily/`)
 
 | OK 手势 | 死鱼眼无语 | 咖啡续命 | 暴怒冒青筋 |
 | :---: | :---: | :---: | :---: |
-| <img src="./img/ok.png" width="160" alt="OK 手势" /> | <img src="./img/deadpan.png" width="160" alt="死鱼眼无语" /> | <img src="./img/coffee.png" width="160" alt="咖啡续命" /> | <img src="./img/angry.png" width="160" alt="暴怒冒青筋" /> |
-| `img/ok.png` | `img/deadpan.png` | `img/coffee.png` | `img/angry.png` |
+| <img src="./stickers/daily/ok.png" width="160" alt="OK 手势" /> | <img src="./stickers/daily/deadpan.png" width="160" alt="死鱼眼无语" /> | <img src="./stickers/daily/coffee.png" width="160" alt="咖啡续命" /> | <img src="./stickers/daily/angry.png" width="160" alt="暴怒冒青筋" /> |
+| `stickers/daily/ok.png` | `stickers/daily/deadpan.png` | `stickers/daily/coffee.png` | `stickers/daily/angry.png` |
 
 | 推眼镜思考 | 震惊 / 瞳孔地震 | 疑惑问号 | 贴贴~（× Luna DevOps） |
 | :---: | :---: | :---: | :---: |
-| <img src="./img/push_glasses.png" width="160" alt="推眼镜思考" /> | <img src="./img/shocked.png" width="160" alt="震惊" /> | <img src="./img/confused.png" width="160" alt="疑惑问号" /> | <img src="./img/tietie_luna.png" width="160" alt="贴贴~" /> |
-| `img/push_glasses.png` | `img/shocked.png` | `img/confused.png` | `img/tietie_luna.png` |
+| <img src="./stickers/daily/push_glasses.png" width="160" alt="推眼镜思考" /> | <img src="./stickers/daily/shocked.png" width="160" alt="震惊" /> | <img src="./stickers/daily/confused.png" width="160" alt="疑惑问号" /> | <img src="./stickers/daily/tietie_luna.png" width="160" alt="贴贴~" /> |
+| `stickers/daily/push_glasses.png` | `stickers/daily/shocked.png` | `stickers/daily/confused.png` | `stickers/daily/tietie_luna.png` |
 
-### 2. 开发 & 云原生可观测
+### 2. 开发 & 云原生可观测 (`stickers/devops/`)
 
 | 在我这里是好的 | 在忙，晚点回 | 服务器炸了（× Luna） | 集群炸了（K8s × Docker） |
 | :---: | :---: | :---: | :---: |
-| <img src="./img/works_on_my_machine.png" width="160" alt="在我这里是好的" /> | <img src="./img/busy.png" width="160" alt="在忙，晚点回" /> | <img src="./img/server_crashed.png" width="160" alt="服务器炸了" /> | <img src="./img/cluster_crashed.png" width="160" alt="集群炸了" /> |
-| `img/works_on_my_machine.png` | `img/busy.png` | `img/server_crashed.png` | `img/cluster_crashed.png` |
+| <img src="./stickers/devops/works_on_my_machine.png" width="160" alt="在我这里是好的" /> | <img src="./stickers/devops/busy.png" width="160" alt="在忙，晚点回" /> | <img src="./stickers/devops/server_crashed.png" width="160" alt="服务器炸了" /> | <img src="./stickers/devops/cluster_crashed.png" width="160" alt="集群炸了" /> |
+| `stickers/devops/works_on_my_machine.png` | `stickers/devops/busy.png` | `stickers/devops/server_crashed.png` | `stickers/devops/cluster_crashed.png` |
 
 | P0告警！救火！（Grafana） | 今日宜摸鱼 | 晚安，明天继续 | 准点下班！ |
 | :---: | :---: | :---: | :---: |
-| <img src="./img/p0_alert.png" width="160" alt="P0告警！救火！" /> | <img src="./img/moyu.png" width="160" alt="今日宜摸鱼" /> | <img src="./img/goodnight.png" width="160" alt="晚安，明天继续" /> | <img src="./img/leave_on_time.png" width="160" alt="准点下班！" /> |
-| `img/p0_alert.png` | `img/moyu.png` | `img/goodnight.png` | `img/leave_on_time.png` |
+| <img src="./stickers/devops/p0_alert.png" width="160" alt="P0告警！救火！" /> | <img src="./stickers/devops/moyu.png" width="160" alt="今日宜摸鱼" /> | <img src="./stickers/devops/goodnight.png" width="160" alt="晚安，明天继续" /> | <img src="./stickers/devops/leave_on_time.png" width="160" alt="准点下班！" /> |
+| `stickers/devops/p0_alert.png` | `stickers/devops/moyu.png` | `stickers/devops/goodnight.png` | `stickers/devops/leave_on_time.png` |
 
 | 项目上线，冲鸭！ | | | |
 | :---: | :---: | :---: | :---: |
-| <img src="./img/project_launch.png" width="160" alt="项目上线，冲鸭！" /> | | | |
-| `img/project_launch.png` | | | |
+| <img src="./stickers/devops/project_launch.png" width="160" alt="项目上线，冲鸭！" /> | | | |
+| `stickers/devops/project_launch.png` | | | |
 
-### 3. AI 打工人
+### 3. AI 打工人 (`stickers/ai/`)
 
 | Token 不足 | 周额度又爆了 (7d) | 模型幻觉 | 上下文过长 |
 | :---: | :---: | :---: | :---: |
-| <img src="./img/token_low.png" width="160" alt="Token 不足" /> | <img src="./img/weekly_quota.png" width="160" alt="周额度又爆了" /> | <img src="./img/hallucination.png" width="160" alt="模型幻觉" /> | <img src="./img/context_overflow.png" width="160" alt="上下文过长" /> |
-| `img/token_low.png` | `img/weekly_quota.png` | `img/hallucination.png` | `img/context_overflow.png` |
+| <img src="./stickers/ai/token_low.png" width="160" alt="Token 不足" /> | <img src="./stickers/ai/weekly_quota.png" width="160" alt="周额度又爆了" /> | <img src="./stickers/ai/hallucination.png" width="160" alt="模型幻觉" /> | <img src="./stickers/ai/context_overflow.png" width="160" alt="上下文过长" /> |
+| `stickers/ai/token_low.png` | `stickers/ai/weekly_quota.png` | `stickers/ai/hallucination.png` | `stickers/ai/context_overflow.png` |
 
 | 已深度思考10秒 | 去吧，SubAgent！ | | |
 | :---: | :---: | :---: | :---: |
-| <img src="./img/deep_thinking.png" width="160" alt="已深度思考10秒" /> | <img src="./img/subagent_go.png" width="160" alt="去吧，SubAgent！" /> | | |
-| `img/deep_thinking.png` | `img/subagent_go.png` | | |
+| <img src="./stickers/ai/deep_thinking.png" width="160" alt="已深度思考10秒" /> | <img src="./stickers/ai/subagent_go.png" width="160" alt="去吧，SubAgent！" /> | | |
+| `stickers/ai/deep_thinking.png` | `stickers/ai/subagent_go.png` | | |
+
+### 4. HTTP 状态码 (`stickers/http/`)
+
+| 200 OK | 300 Multiple Choices | 301 Moved Permanently | 307 Temporary Redirect |
+| :---: | :---: | :---: | :---: |
+| <img src="./stickers/http/200.png" width="160" alt="200 OK" /> | <img src="./stickers/http/300.png" width="160" alt="300 Multiple Choices" /> | <img src="./stickers/http/301.png" width="160" alt="301 Moved Permanently" /> | <img src="./stickers/http/307.png" width="160" alt="307 Temporary Redirect" /> |
+| `stickers/http/200.png` | `stickers/http/300.png` | `stickers/http/301.png` | `stickers/http/307.png` |
+
+| 400 Bad Request | 401 Unauthorized | 402 Payment Required | 403 Forbidden |
+| :---: | :---: | :---: | :---: |
+| <img src="./stickers/http/400.png" width="160" alt="400 Bad Request" /> | <img src="./stickers/http/401.png" width="160" alt="401 Unauthorized" /> | <img src="./stickers/http/402.png" width="160" alt="402 Payment Required" /> | <img src="./stickers/http/403.png" width="160" alt="403 Forbidden" /> |
+| `stickers/http/400.png` | `stickers/http/401.png` | `stickers/http/402.png` | `stickers/http/403.png` |
+
+| 404 Not Found | 405 Method Not Allowed | 413 Payload Too Large | 418 I'm a teapot |
+| :---: | :---: | :---: | :---: |
+| <img src="./stickers/http/404.png" width="160" alt="404 Not Found" /> | <img src="./stickers/http/405.png" width="160" alt="405 Method Not Allowed" /> | <img src="./stickers/http/413.png" width="160" alt="413 Payload Too Large" /> | <img src="./stickers/http/418.png" width="160" alt="418 I'm a teapot" /> |
+| `stickers/http/404.png` | `stickers/http/405.png` | `stickers/http/413.png` | `stickers/http/418.png` |
+
+| 429 Too Many Requests | 451 Unavailable For Legal Reasons | 500 Internal Server Error | 502 Bad Gateway |
+| :---: | :---: | :---: | :---: |
+| <img src="./stickers/http/429.png" width="160" alt="429 Too Many Requests" /> | <img src="./stickers/http/451.png" width="160" alt="451 Unavailable For Legal Reasons" /> | <img src="./stickers/http/500.png" width="160" alt="500 Internal Server Error" /> | <img src="./stickers/http/502.png" width="160" alt="502 Bad Gateway" /> |
+| `stickers/http/429.png` | `stickers/http/451.png` | `stickers/http/500.png` | `stickers/http/502.png` |
+
+| 503 Service Unavailable | 504 Gateway Timeout | 520 I Love You（彩蛋） | 521 Web Server Is Down (CF) |
+| :---: | :---: | :---: | :---: |
+| <img src="./stickers/http/503.png" width="160" alt="503 Service Unavailable" /> | <img src="./stickers/http/504.png" width="160" alt="504 Gateway Timeout" /> | <img src="./stickers/http/520.png" width="160" alt="520 I Love You" /> | <img src="./stickers/http/521.png" width="160" alt="521 Web Server Is Down" /> |
+| `stickers/http/503.png` | `stickers/http/504.png` | `stickers/http/520.png` | `stickers/http/521.png` |
+
+| 522 Connection Timed Out (CF) | 523 Origin Is Unreachable (CF) | 530 Origin DNS Error (CF) | |
+| :---: | :---: | :---: | :---: |
+| <img src="./stickers/http/522.png" width="160" alt="522 Connection Timed Out" /> | <img src="./stickers/http/523.png" width="160" alt="523 Origin Is Unreachable" /> | <img src="./stickers/http/530.png" width="160" alt="530 Origin DNS Error" /> | |
+| `stickers/http/522.png` | `stickers/http/523.png` | `stickers/http/530.png` | |
 
 ---
 

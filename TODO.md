@@ -4,11 +4,11 @@
 
 ## 一、已完成（Batch 3 · 通过 Google Flow Nano Banana 3 生成）
 
-- [x] **重绘 `img/cluster_crashed.png`（集群炸了 / CrashLoopBackOff）** — 左 Luna 娘怒开 K8s 货轮 × 右 SnowyKami 骑 Docker 蓝鲸相撞，并融合了左图 SnowyKami 惊恐表情与右图鲸鱼 `> <` 疼嘴表情。
-- [x] **`img/hallucination.png` — 模型幻觉**
-- [x] **`img/weekly_quota.png` — 周额度又爆了 (7d Limit)**
-- [x] **`img/context_overflow.png` — 上下文过长**
-- [x] **`img/deep_thinking.png` — 已深度思考10秒**
+- [x] **重绘 `stickers/devops/cluster_crashed.png`（集群炸了 / CrashLoopBackOff）** — 左 Luna 娘怒开 K8s 货轮 × 右 SnowyKami 骑 Docker 蓝鲸相撞，并融合了左图 SnowyKami 惊恐表情与右图鲸鱼 `> <` 疼嘴表情。
+- [x] **`stickers/ai/hallucination.png` — 模型幻觉**
+- [x] **`stickers/ai/weekly_quota.png` — 周额度又爆了 (7d Limit)**
+- [x] **`stickers/ai/context_overflow.png` — 上下文过长**
+- [x] **`stickers/ai/deep_thinking.png` — 已深度思考10秒**
 
 ---
 
@@ -44,7 +44,7 @@
    - 粉色版本 OC：`ref/pink_oc_master_ref.png`
    - 联动角色（Luna DevOps 吉祥物）：`ref/luna_master_ref.png`（白毛蓝挑染 + 六边形 L 发夹 + 蓝白机能连帽卫衣）
 2. **输出规格**：
-   - 全部输出为 **`512 × 512 px` 透明通道 PNG**，存放在 `img/` 目录并同步更新 `README.md`。
+   - 全部输出为 **`512 × 512 px` 透明通道 PNG**，按分类存放在 `stickers/<category>/` 目录并同步更新 `README.md`。
    - **无背景纯角色图**：采用「外轮廓圆润模切 + 内部缝隙填白 + 独立氛围组件保留」，文本区套圆角矩形白底卡片。
    - **有场景图（办公桌/海面等）**：顶部文字区透明镂空 + 圆角白底标题卡片，下方为圆角白边场景卡片。
 3. **细节约定**：
