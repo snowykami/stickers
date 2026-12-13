@@ -14,10 +14,15 @@
 | <img src="./stickers/daily/push_glasses.png" width="160" alt="推眼镜思考" /> | <img src="./stickers/daily/shocked.png" width="160" alt="震惊" /> | <img src="./stickers/daily/confused.png" width="160" alt="疑惑问号" /> | <img src="./stickers/daily/tietie_luna.png" width="160" alt="贴贴~" /> |
 | `stickers/daily/push_glasses.png` | `stickers/daily/shocked.png` | `stickers/daily/confused.png` | `stickers/daily/tietie_luna.png` |
 
-| 猫死掉！（猫耳） | 摸摸~（猫耳） | 男的敢靠近一棒子打死（猫耳） | |
+| 猫死掉！（猫耳） | 摸摸~（猫耳） | 男的敢靠近一棒子打死（猫耳） | 我有玉玉症（猫耳） |
 | :---: | :---: | :---: | :---: |
-| <img src="./stickers/daily/neko_dead.png" width="160" alt="猫死掉！" /> | <img src="./stickers/daily/neko_pat.png" width="160" alt="摸摸~" /> | <img src="./stickers/daily/stay_away_bonk.png" width="160" alt="男的敢靠近一棒子打死" /> | |
-| `stickers/daily/neko_dead.png` | `stickers/daily/neko_pat.png` | `stickers/daily/stay_away_bonk.png` | |
+| <img src="./stickers/daily/neko_dead.png" width="160" alt="猫死掉！" /> | <img src="./stickers/daily/neko_pat.png" width="160" alt="摸摸~" /> | <img src="./stickers/daily/stay_away_bonk.png" width="160" alt="男的敢靠近一棒子打死" /> | <img src="./stickers/daily/yuyu.png" width="160" alt="我有玉玉症" /> |
+| `stickers/daily/neko_dead.png` | `stickers/daily/neko_pat.png` | `stickers/daily/stay_away_bonk.png` | `stickers/daily/yuyu.png` |
+
+| 我真得控制你了（× Luna） | 真可爱，你是我的了（× Luna） | | |
+| :---: | :---: | :---: | :---: |
+| <img src="./stickers/daily/control_you.png" width="160" alt="我真得控制你了" /> | <img src="./stickers/daily/hug_mine.png" width="160" alt="真可爱，你是我的了" /> | | |
+| `stickers/daily/control_you.png` | `stickers/daily/hug_mine.png` | | |
 
 ### 2. 开发 & 云原生可观测 (`stickers/devops/`)
 
@@ -35,6 +40,11 @@
 | :---: | :---: | :---: | :---: |
 | <img src="./stickers/devops/project_launch.png" width="160" alt="项目上线，冲鸭！" /> | <img src="./stickers/devops/git_force_push.png" width="160" alt="git push --force" /> | <img src="./stickers/devops/git_merge.png" width="160" alt="git merge" /> | <img src="./stickers/devops/intern_dont_ask.png" width="160" alt="我实习生 别问我" /> |
 | `stickers/devops/project_launch.png` | `stickers/devops/git_force_push.png` | `stickers/devops/git_merge.png` | `stickers/devops/intern_dont_ask.png` |
+
+| 教我编程（× Luna · 猫耳） | | | |
+| :---: | :---: | :---: | :---: |
+| <img src="./stickers/devops/teach_me_coding.png" width="160" alt="教我编程" /> | | | |
+| `stickers/devops/teach_me_coding.png` | | | |
 
 ### 3. AI 打工人 (`stickers/ai/`)
 
